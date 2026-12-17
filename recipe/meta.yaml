@@ -1,5 +1,5 @@
 {% set name = "idaes-pse" %}
-{% set version = "2.13.0" %}
+{% set version = "2.14.0" %}
 
 package:
   name: "{{ name|lower }}"
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/i/idaes-pse/idaes_pse-{{ version }}.tar.gz
-  sha256: f2a96ea4e8edfd92976f4345c053b027d7df3458bb52cb6d47c7681383bed37f
+  sha256: 5dc160666fcfc549ae7a5002790fb3fe10430a65606148afbfb1eb68b999b5c4
 
 build:
   noarch: python
